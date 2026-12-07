@@ -1,4 +1,4 @@
-package com.ousl.student_service;
+package com.ousl.studentservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
