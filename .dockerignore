@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.tar
+*.tar.gz
+*.zip
+.git
+.github
+target
+.idea
+.vscode
