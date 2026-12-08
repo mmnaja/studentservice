@@ -21,7 +21,7 @@ public class StudentController {
         this.repository = repository;
     }
 
-    // CREATE
+    // CREATE Student
     @PostMapping
     public ResponseEntity<Student> createStudent(
             @Valid @RequestBody Student student) {
@@ -33,13 +33,13 @@ public class StudentController {
                 .body(saved);
     }
 
-    // READ ALL
+    // READ ALL Students
     @GetMapping
     public List<Student> getAllStudents() {
         return repository.findAll();
     }
 
-    // READ ONE
+    // READ ONE Student by given id
     @GetMapping("/{id}")
     public ResponseEntity<Student> getStudentById(
             @PathVariable Long id) {
@@ -49,7 +49,7 @@ public class StudentController {
                 .orElse(ResponseEntity.notFound().build());
     }
 
-    // UPDATE
+    // UPDATE Student given by id
     @PutMapping("/{id}")
     public ResponseEntity<Student> updateStudent(
             @PathVariable Long id,
@@ -66,7 +66,7 @@ public class StudentController {
                 .orElse(ResponseEntity.notFound().build());
     }
 
-    // DELETE
+    // DELETE Student given by id
     @DeleteMapping("/{id}")
     public ResponseEntity<Void> deleteStudent(
             @PathVariable Long id) {
